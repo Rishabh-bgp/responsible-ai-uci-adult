@@ -273,6 +273,8 @@ requirements.txt  LICENSE  README.md
 
 ## 👥 Contributors
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 | Name | Affiliation | Contribution |
 |---|---|---|
 | **Rishabh Aryan** (lead) | M.Tech (Artificial Intelligence and Data Science), Department of Computer Science and Engineering, Indian Institute of Information Technology, Bhagalpur, Bihar, India · rishabh.250201011@iiitbh.ac.in | Conceptualization, modelling pipeline, fairness evaluation and mitigation, live dashboard |
